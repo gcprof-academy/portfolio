@@ -1,0 +1,32 @@
+{
+  "title": "PS-M1",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<main>\r\n  <h1>Il portfolio di Ada</h1>\r\n  <p>Mi piace la robotica. Qui raccolgo i progetti che realizzo a scuola.</p>\r\n  <a href=\"#progetti\">Vai ai progetti</a>\r\n\r\n  <section id=\"progetti\">\r\n    <h2>Progetti</h2>\r\n    <p>Il mio primo progetto sarà una stazione meteo.</p>\r\n  </section>\r\n</main>"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "49"
+}
